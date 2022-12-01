@@ -1,6 +1,6 @@
 _This document is currently may be out-of-date and may contain errors. It is retained for historical reference._ 
 
-### Overview
+## Overview
 
 This document illustrates the impact of the coordinate system updates associated with the first few releases of Cell Locator. It was helpful for implementing the these features:
 * [Annotation file versioning](https://github.com/BICCN/cell-locator/pull/172) in [0.1.0-2021-05-21](https://github.com/BICCN/cell-locator/releases/tag/0.1.0-2021-05-21).
